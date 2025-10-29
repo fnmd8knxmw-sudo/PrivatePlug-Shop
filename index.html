@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PrivatePlug.Shop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="space"></canvas>
+
+  <header class="site-header">
+    <div class="logo">PrivatePlug.Shop</div>
+    <nav>
+      <a href="admin.html" class="btn">Admin</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>PrivatePlug.Shop</h1>
+      <p class="tagline">Exclusive drops. Cosmic vibes.</p>
+    </section>
+
+    <section class="products" id="products">
+      <!-- Products will be inserted here by app.js -->
+    </section>
+
+    <section class="controls">
+      <button id="importBtn" class="btn subtle">Import products (JSON)</button>
+      <button id="exportBtn" class="btn subtle">Export products (JSON)</button>
+    </section>
+
+    <footer class="footer">
+      <p>Built for <strong>PrivatePlug.Shop</strong> • Dark theme • Local admin</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PrivatePlug.Shop — Admin</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="space"></canvas>
+
+  <header class="site-header">
+    <div class="logo">PrivatePlug.Shop — Admin</div>
+    <nav>
+      <a href="index.html" class="btn">Store</a>
+    </nav>
+  </header>
+
+  <main class="container admin">
+    <h2>Admin panel</h2>
+    <p class="muted">Add, edit, and remove products. Data is saved in your browser (localStorage).</p>
+
+    <form id="productForm" class="card">
+      <label>Product name<input type="text" id="pName" placeholder="e.g. Astro Hoodie" required></label>
+      <label>Price (USD)<input type="number" id="pPrice" placeholder="e.g. 45.00" step="0.01" required></label>
+      <label>Image URL<input type="url" id="pImage" placeholder="https://..." required></label>
+      <label>Short description<textarea id="pDesc" placeholder="Short description"></textarea></label>
+      <label>Checkout link (PayPal/Shopify/Stripe URL or PayPal.Me)<input type="url" id="pLink" placeholder="https://paypal.me/yourname/45"></label>
+      <div class="row">
+        <button type="submit" class="btn">Add / Save</button>
+        <button id="clearAll" type="button" class="btn subtle">Clear all products</button>
+      </div>
+    </form>
+
+    <section id="prodList"></section>
+
+    <footer class="footer">
+      <p>Local admin — no backend. Use export/import to backup.</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
